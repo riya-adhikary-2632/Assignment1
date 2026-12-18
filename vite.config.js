@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/assignment1/',
+  base: '/Assignment1/',
   devtools: {
     apply: 'serve',
   },
